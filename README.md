@@ -5,6 +5,11 @@
 
 ---
 
+## 🚀 Демо
+
+👉 https://dias-frontend.github.io/vertical-slider/
+
+---
 
 
 ## 📌 Функционал
@@ -46,7 +51,7 @@ project/
 
 ## 🖥️ Как запустить
 
-git clone https://github.com/dias-frontend/vertical-slider
+git clone https://github.com/dias-frontend/vertical-slider.git
 
 Открой файл:
 index.html
